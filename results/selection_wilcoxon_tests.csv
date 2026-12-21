@@ -1,0 +1,7 @@
+policy_A,policy_B,metric,mean_diff_A_minus_B,wilcoxon_stat,p_value
+Clf: label (best),Reg: argmin(pred MSE),MSE_regret,-0.0009932057815860834,4550.0,5.945951034848902e-13
+Clf: strict_best (best),Reg: argmin(pred MSE),MSE_regret,-0.0013706013445452274,125.0,0.00012774301113149903
+Reg: argmin(pred BER),Reg: argmin(pred MSE),BER_regret,-0.0004405737704918025,302.0,0.8311732047762057
+Clf: label (best),Reg: argmin(pred BER),BER_regret,-0.00032786885245901737,153.5,0.1660467771349975
+Reg: argmin(pred MSE),Baseline: Always RLS-DFE,MSE_regret,0.0012865004359909492,154.0,0.004920498275878322
+Reg: argmin(pred MSE),Baseline: Always LMS,MSE_regret,-27.586852132009025,125.0,8.88655660566719e-39

@@ -1,0 +1,13 @@
+feat_1,feat_2,pearson_r,spearman_rho
+alpha_gg,beta_gg,1.0,0.9732
+scint_index,isi_severity,0.9914,0.9957
+jitter_std_m,pointing_loss,-0.9817,-1.0
+gamma_ext_per_km,snr_db,-0.9771,-0.9497
+Cn2,sigma_r2,0.9707,0.9917
+Cn2,scint_index,0.9294,0.9917
+sigma_r2,scint_index,0.9089,1.0
+atten_factor,scint_index,-0.8969,-0.9374
+Cn2,isi_severity,0.8961,0.9878
+atten_factor,isi_severity,-0.8909,-0.9407
+sigma_r2,isi_severity,0.8756,0.9957
+L_m,scint_index,0.8559,0.9283
